@@ -13,7 +13,8 @@ A personal **Today I Learned (TIL)** repository for capturing short, timestamped
 ## How to add a new entry
 1. Create or open today’s file in `/log` using the `YYYY-MM-DD.md` format.
 2. Add bullet points with a timestamp and concise takeaway.
-3. Keep entries factual, short, and useful for future reference.
+3. If more than one entry is created on the same day, keep adding timestamped bullets to the existing `YYYY-MM-DD.md` file rather than creating duplicate filenames.
+4. Keep entries factual, short, and useful for future reference.
 
 ### Recommended entry format
 ```md
