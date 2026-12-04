@@ -37,5 +37,13 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening issues or pull req
 - [Security Policy](SECURITY.md)
 - [License](LICENSE)
 
+#### Daily entry template
+
+```md
+# YYYY-MM-DD
+
+- **HH:MM TZ** — **Topic:** One concise takeaway.
+- **HH:MM TZ** — **Topic:** A second takeaway.
+
 ---
 If you maintain your own TIL repo, feel free to fork this structure and adapt it.
