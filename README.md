@@ -18,7 +18,7 @@ A personal **Today I Learned (TIL)** repository for capturing short, timestamped
 
 ### Recommended entry format
 ```md
-**HH:MM TZ** — What you learned and why it matters (for example, `09:30 IST`).
+- **HH:MM TZ** — **Topic:** What you learned and why it matters.
 ```
 
 ## Scope
